@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "myrain",
+  "version": "1.0.0",
+  "name": "My Rain",
+  "description": "Client-side visual rain and thunder",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.myrain.MyRain"] },
+  "mixins": ["myrain.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
